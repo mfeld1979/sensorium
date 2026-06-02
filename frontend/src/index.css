@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+/* Schmaler Scrollbar fuer Code-Panels */
+.thin-scroll::-webkit-scrollbar { width: 8px; height: 8px; }
+.thin-scroll::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+
+/* sanftes Aufklappen der Accordion-Sektionen */
+@keyframes d2e-open {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.d2e-open { animation: d2e-open 0.35s ease-out; }
+
+/* Minimaler Prose-Stil fuer die Markdown-Vorschau */
+.prose-d2e h1 { font-size: 1.6rem; font-weight: 700; margin: 0.6em 0 0.3em; }
+.prose-d2e h2 { font-size: 1.3rem; font-weight: 700; margin: 0.6em 0 0.3em; }
+.prose-d2e h3 { font-size: 1.1rem; font-weight: 600; margin: 0.5em 0 0.3em; }
+.prose-d2e p  { margin: 0.4em 0; line-height: 1.55; }
+.prose-d2e ul { list-style: disc; padding-left: 1.4em; margin: 0.4em 0; }
+.prose-d2e ol { list-style: decimal; padding-left: 1.4em; margin: 0.4em 0; }
+.prose-d2e em { font-style: italic; color: #475569; }
+.prose-d2e strong { font-weight: 700; }
+.prose-d2e table { border-collapse: collapse; margin: 0.5em 0; }
+.prose-d2e th, .prose-d2e td { border: 1px solid #cbd5e1; padding: 0.25em 0.6em; }
+.prose-d2e code { background: #f1f5f9; padding: 0 0.3em; border-radius: 3px; font-size: 0.9em; }

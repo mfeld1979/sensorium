@@ -1,0 +1,34 @@
+# Design2Editable — Backend (Python 3.10–3.12 empfohlen; NICHT 3.14)
+# Kern: deterministischer PDF-Pfad + IR + Emitter + Render-Diff + Server.
+fastapi
+uvicorn[standard]
+python-multipart
+sse-starlette
+pymupdf
+pdfplumber
+pillow
+pillow-heif
+numpy
+scikit-image
+opencv-python-headless
+typst
+
+# --- Office-Adapter (pptx/docx/xlsx -> IR, struktur-tragend) ---
+python-pptx
+python-docx
+openpyxl
+beautifulsoup4
+lxml
+striprtf
+extract-msg
+
+# --- Raster-/Bild-Pfad (OCR) ---
+# Lokales OCR. Auf Python 3.13/3.14 (noch) keine Wheels -> 3.10–3.12 nutzen.
+paddlepaddle
+paddleocr
+
+# --- Optional: lokales VLM (Qwen3-VL) ---
+# Praktisch v. a. mit GPU. Per VLM_PROVIDER=local aktivierbar.
+# transformers
+# torch
+# accelerate

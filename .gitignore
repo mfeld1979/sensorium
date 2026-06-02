@@ -1,0 +1,36 @@
+# ── Python ─────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# ── Node / frontend ────────────────────────────────────
+node_modules/
+
+# ── Generated frontend build (run build-frontend.ps1) ──
+backend/app/static/
+
+# ── Runtime caches & tuning artifacts ──────────────────
+backend/.ocr_cache/
+backend/tuned_params.json
+
+# ── Secrets / environment (keep .env.example) ──────────
+.env
+.env.*
+!.env.example
+
+# ── External / non-synthetic samples (provenance/copyright) ──
+# Only synthetic, script-generated samples are tracked (test.*, sample.pdf).
+samples/infographic.png
+samples/katalog.jpg
+samples/sample.png
+
+# ── Logs / OS / editor ─────────────────────────────────
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
